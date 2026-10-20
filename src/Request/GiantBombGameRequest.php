@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Scraper\ScraperGiantBomb\Request;
 
@@ -17,6 +19,7 @@ class GiantBombGameRequest extends GiantBombRequest
     public function setId(string $id): self
     {
         $this->id = $id;
+
         return $this;
     }
 }

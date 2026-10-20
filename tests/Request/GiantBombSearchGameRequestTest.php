@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Scraper\ScraperGiantBomb\Tests\Request;
 
@@ -9,7 +11,7 @@ use Scraper\ScraperGiantBomb\Request\GiantBombSearchGameRequest;
 /**
  * @internal
  */
-class GiantBombSearchGameRequestTest extends AbtractRequestTest
+class GiantBombSearchGameRequestTest extends AbstractRequestTestCase
 {
     public function testGiantBombSearchGameRequest(): void
     {

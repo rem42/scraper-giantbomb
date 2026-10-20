@@ -1,7 +1,7 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Scraper\ScraperGiantBomb\Model;
 
-class Person extends Type
-{
-}
+class Person extends Type {}

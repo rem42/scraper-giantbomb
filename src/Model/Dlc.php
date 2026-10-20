@@ -1,7 +1,7 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Scraper\ScraperGiantBomb\Model;
 
-class Dlc extends Type
-{
-}
+class Dlc extends Type {}

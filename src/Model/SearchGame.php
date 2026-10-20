@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Scraper\ScraperGiantBomb\Model;
 
@@ -10,6 +12,7 @@ class SearchGame extends Search
     public function addResults(GameSearch $result): self
     {
         $this->results[] = $result;
+
         return $this;
     }
 }

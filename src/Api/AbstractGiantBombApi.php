@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Scraper\ScraperGiantBomb\Api;
 
@@ -16,6 +18,7 @@ abstract class AbstractGiantBombApi extends AbstractApi
             throw new \Exception('no result');
         }
 
+        /** @var array<string, array<string, array<string, mixed>>> $content */
         $jsonContent = json_encode($this->getContent($content), \JSON_THROW_ON_ERROR);
 
         /* @phpstan-ignore-next-line */

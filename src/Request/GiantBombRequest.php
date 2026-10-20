@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Scraper\ScraperGiantBomb\Request;
 
@@ -15,7 +17,7 @@ abstract class GiantBombRequest extends ScraperRequest implements RequestQuery
     protected array $parameters = [];
 
     public function __construct(
-        protected string $apiKey
+        protected string $apiKey,
     ) {}
 
     /**
